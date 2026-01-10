@@ -24,7 +24,7 @@ numpy = "^1.24.2"  #=1.24.2
 matplotlib = "^3.7.2"
 pandas = "^2.0.3"
 tsne-torch = "^1.0.1"
-setuptools = "^67.7.2"
+setuptools = "^78.1.1"
 Cython = "^0.29.27"
 pytest = "^7.3.1"
 pytest-cov = "^4.0.0"
